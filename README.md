@@ -32,10 +32,9 @@ flappy-bird/
 │
 ├── flappybird.py
 ├── README.md
-└── docs/
-    ├── FlappyBird_SDLC.docx
-    ├── FlappyBird_TestCases.xlsx
-    └── FlappyBird_Presentation.pptx
+├── FlappyBird_SDLC.docx
+├── FlappyBird_TestCases.xlsx
+└── FlappyBird_Presentation.pptx
 ```
 
 ---
